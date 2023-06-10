@@ -24,5 +24,7 @@ Similarly, in programming, you'll write instructions in a programming language t
 
 Programmers use their creativity and problem-solving skills to design and implement these instructions. They analyze a problem, break it down into smaller steps, and write the necessary code to solve it. The code is then run on a computer, and the desired output or action is achieved.
 
-In your next blog post, you can discuss variables, if-else statements, loops, and other fundamental concepts in programming. These concepts allow programmers to create more complex and interactive programs.
+There are certain tools in each programming language that helps write code. Most useful of them are variable, if else, loop, etc. In the next doc, I will be discussing variables, if-else statements, loops, and other fundamental concepts in programming. These concepts allow programmers to create more complex and interactive programs.
+
+Let's do it 🚀. See ya there
 
