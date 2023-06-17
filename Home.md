@@ -30,11 +30,13 @@ Programmers use their creativity and problem-solving skills to design and implem
 
 There are certain tools in each programming language that helps write code. Most useful of them are variable, if else, loop, etc. In the next doc, I will be discussing variables, if-else statements, loops, and other fundamental concepts in programming. These concepts allow programmers to create more complex and interactive programs.
 
-Before using these tools, programmers do the planning about how to solve it. While planning the write Algorithms, and Pseudocode. Let's understand what's that.
+Before using these tools, programmers do the planning about how to solve the problem. While planning they write Algorithms and Pseudocode. Let's understand what's that.
 
 ## What are Algorithms and Pseudocode: Simplified Explanation
 
 ### What is an Algorithm?
+
+You may have heard the word algorithm many times. It's a general-purpose word.
 
 An algorithm is a systematic set of instructions that solves a problem or accomplishes a task. It acts as a step-by-step plan guiding us to the desired outcome. Algorithms are used in various fields, providing a structured approach to problem-solving.
 
