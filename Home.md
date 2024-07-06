@@ -1,4 +1,6 @@
-Welcome to the programming wiki!
+Welcome to the Programming Fundamentals docs. This course is designed to introduce you to the basic concepts of programming and help you develop the skills needed to write code and solve problems.
+
+In this course, you'll learn about programming languages, algorithms, pseudocode, variables, data types, control structures, functions, and more. These concepts are essential building blocks for any aspiring programmer, and mastering them will enable you to create your own programs and applications.
 
 ## What is Programing?
 
@@ -51,14 +53,16 @@ Maybe these still sound a bit identical, let's their differences, it would give 
 While both algorithms and pseudocode are related to problem-solving and describe a sequence of steps, they differ in purpose and level of detail.
 
 a) Purpose:
+
 - Algorithms: An algorithm provides a high-level plan or strategy for solving a problem. It defines the logical and systematic steps required to achieve a specific goal or solve a problem.
 - Pseudocode: Pseudocode is a representation of an algorithm using a mixture of natural language and simplified programming constructs. Its purpose is to bridge the gap between human understanding and actual code. Pseudocode serves as an intermediate step, enabling the description of the algorithm's logic in a readable and understandable manner.
 
 b) Level of Detail:
+
 - Algorithms: Algorithms provide a conceptual and high-level overview of the steps involved in solving a problem. They may be described using natural language or visual tools like flowcharts, focusing on the logical sequence of actions.
 - Pseudocode: Pseudocode offers a more detailed representation compared to algorithms. It employs a combination of natural language and simplified programming syntax to describe the steps of an algorithm. Pseudocode can include variables, loops, conditional statements, and other programming-like elements without adhering to the strict syntax of a specific programming language.
 
+Let's do it 🚀. See you there
 
-
-Let's do it 🚀. See ya there
-
+[Next](./Variables.md)
+```
